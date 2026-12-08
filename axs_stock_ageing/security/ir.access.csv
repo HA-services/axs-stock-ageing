@@ -1,0 +1,8 @@
+id,name,model_id,group_id/id,operation,domain
+access_stock_ageing_user,stock ageing user,axs.stock.ageing,stock.group_stock_user,crud,"[('user_id', '=', user.id)]"
+access_stock_ageing_manager,stock ageing manager,axs.stock.ageing,stock.group_stock_manager,crud,
+access_stock_ageing_line_user,stock ageing line user,axs.stock.ageing.line,stock.group_stock_user,crud,"[('ageing_id.user_id', '=', user.id)]"
+access_stock_ageing_line_manager,stock ageing line manager,axs.stock.ageing.line,stock.group_stock_manager,crud,
+access_stock_ageing_wizard_user,stock ageing wizard,axs.stock.ageing.wizard,stock.group_stock_user,crud,
+rule_stock_ageing_company,Inventory ageing: allowed companies,axs.stock.ageing,,crud,"[('company_id', 'in', company_ids)]"
+rule_stock_ageing_line_company,Inventory ageing lines: allowed companies,axs.stock.ageing.line,,crud,"[('company_id', 'in', company_ids)]"

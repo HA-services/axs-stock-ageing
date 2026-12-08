@@ -1,0 +1,939 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_stock_ageing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:44+0000\n"
+"PO-Revision-Date: 2026-12-08 09:44+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid " and %s more"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "%s days"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.actions.report,print_report_name:axs_stock_ageing.action_report_stock_ageing
+msgid "'Inventory Ageing %s' % object.date"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid ""
+",\n"
+"                            prepared by"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid ", valuation:"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid ""
+".\n"
+"                            Grouped by"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__ageing_id
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Ageing"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_list
+msgid "Ageing Analyses"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__date
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__date
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_search
+msgid "Ageing Date"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.actions.act_window,name:axs_stock_ageing.action_stock_ageing
+#: model:ir.ui.menu,name:axs_stock_ageing.menu_stock_ageing_history
+msgid "Ageing History"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_form
+msgid "Ageing Line"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/wizard/ageing_wizard.py:0
+msgid "Ageing as of %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "All stock"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Analysis"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__avg_age
+msgid "Average Age (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Avg. Age"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__bound_1
+msgid "Bucket 1 up to"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__bound_2
+msgid "Bucket 2 up to"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__bound_3
+msgid "Bucket 3 up to"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__bound_4
+msgid "Bucket 4 up to"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__bucket_mode
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__bucket_mode
+msgid "Buckets"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "By Category"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_form
+msgid "By age"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Categories"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__categ_id
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Category"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__preview
+msgid "Columns"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__company_id
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__company_id
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__company_id
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__group_by__company
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__group_by__company
+msgid "Company"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__duration
+msgid "Computed In (s)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__cost_basis
+msgid "Cost Basis"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__create_uid
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__create_uid
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__create_date
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__create_date
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__currency_id
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__cost_basis__cost
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__cost_basis__cost
+msgid "Current product cost"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__bucket_mode__custom
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__bucket_mode__custom
+msgid "Custom ranges"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Custom ranges must be increasing, for example 30, 60, 90 and 180 days."
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__idle_days
+msgid "Days Without Outgoing"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing_line__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__display_name
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__display_name
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__bucket_mode__period
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__bucket_mode__period
+msgid "Equal periods"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Excel"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__filters_text
+msgid "Filters"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Grouped by"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Has Stock"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.module.module,summary:base.module_axs_stock_ageing
+msgid ""
+"How long your stock has been on the shelf and what it is worth: five age "
+"buckets, FIFO receipt cost, idle stock, warehouses, locations, categories, "
+"pivot, graph, PDF and Excel."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__id
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__id
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__is_idle
+msgid "Idle"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__idle_days
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__idle_days
+msgid "Idle After (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Idle Stock"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__idle_value
+msgid "Idle Stock Value"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Idle Value"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Idle stock (no outgoing movement for"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.actions.act_window,name:axs_stock_ageing.action_stock_ageing_lines
+#: model:ir.actions.act_window,name:axs_stock_ageing.action_stock_ageing_wizard
+#: model:ir.actions.report,name:axs_stock_ageing.action_report_stock_ageing
+#: model:ir.ui.menu,name:axs_stock_ageing.menu_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_graph
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_list
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_pivot
+msgid "Inventory Ageing"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model,name:axs_stock_ageing.model_axs_stock_ageing
+msgid "Inventory Ageing Analysis"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model,name:axs_stock_ageing.model_axs_stock_ageing_line
+msgid "Inventory Ageing Line"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model,name:axs_stock_ageing.model_axs_stock_ageing_wizard
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Inventory Ageing Report"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.module.module,shortdesc:base.module_axs_stock_ageing
+msgid ""
+"Inventory Ageing Report Pro | Stock Aging by Warehouse, Location and "
+"Category, PDF and Excel"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Inventory Ageing as of"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Inventory Ageing as of %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.actions.server,name:axs_stock_ageing.cron_stock_ageing_cleanup_ir_actions_server
+msgid "Inventory Ageing: delete old analyses"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.module.module,description:base.module_axs_stock_ageing
+msgid "Inventory ageing analysis by AXSync."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__pinned
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Keep"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_search
+msgid "Kept"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing__pinned
+msgid "Kept analyses are never deleted by the automatic clean-up."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__label_1
+msgid "Label 1"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__label_2
+msgid "Label 2"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__label_3
+msgid "Label 3"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__label_4
+msgid "Label 4"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__label_5
+msgid "Label 5"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__last_out_date
+msgid "Last Outgoing"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__write_uid
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__write_uid
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__write_date
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__write_date
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid ""
+"Leave a filter empty to include everything. Categories include their sub-categories, and locations\n"
+"                    their sub-locations."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__line_count
+msgid "Line Count"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__line_ids
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Lines"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__location_id
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__group_by__location
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__group_by__location
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Location"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__location_ids
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__location_ids
+msgid "Locations"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Moves of %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_search
+msgid "My Analyses"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__is_negative
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Negative Stock"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.actions.act_window,help:axs_stock_ageing.action_stock_ageing
+msgid "No ageing analysis yet"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.actions.act_window,help:axs_stock_ageing.action_stock_ageing_lines
+msgid "No stock in this analysis"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "No stock in this analysis."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.actions.act_window,help:axs_stock_ageing.action_stock_ageing_lines
+msgid ""
+"No storable product had stock in the selected warehouses and locations on "
+"the ageing date."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__oldest_has_stock
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Oldest Bucket Has Stock"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__oldest_date
+msgid "Oldest Receipt"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Open Analysis"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Options"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Over %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "PDF"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__period_length
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__period_length
+msgid "Period Length (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__user_id
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_search
+msgid "Prepared By"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_list
+msgid "Prepared On"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__product_id
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Product"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__category_ids
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__category_ids
+msgid "Product Categories"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__product_ids
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__product_ids
+msgid "Products"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Qty %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__qty_1
+msgid "Qty Bucket 1"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__qty_2
+msgid "Qty Bucket 2"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__qty_3
+msgid "Qty Bucket 3"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__qty_4
+msgid "Qty Bucket 4"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__qty_5
+msgid "Qty Bucket 5"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__quantity
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__quantity
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Quantity"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Ranges (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__cost_basis__receipt
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__cost_basis__receipt
+msgid "Receipt cost (FIFO)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing__cost_basis
+msgid ""
+"Receipt cost: each received quantity keeps the unit price of its receipt "
+"(the product cost when the receipt has none)."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Recompute"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__default_code
+msgid "Reference"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Release"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.actions.act_window,help:axs_stock_ageing.action_stock_ageing
+msgid ""
+"Run Inventory &gt; Reporting &gt; Inventory Ageing. Each analysis is kept here so you can compare periods;\n"
+"               mark the ones to keep, the others are cleaned up automatically."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__cost_basis__price
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__cost_basis__price
+msgid "Sales price"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Scope"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__group_by
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__group_by
+msgid "Stock Grouped By"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_form
+msgid "Stock Moves"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing__date
+msgid ""
+"Stock on hand at the end of this day is aged from the date it was received."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "Stock value by age (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Stock value by category and age"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing__idle_days
+msgid ""
+"Stock with no outgoing movement for this number of days is marked as idle."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__summary_html
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "Summary"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "The Python library xlsxwriter is required for Excel files."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.constraint,message:axs_stock_ageing.constraint_axs_stock_ageing_idle_positive
+msgid "The idle threshold cannot be negative."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_form
+msgid "The lines are computed again with today's moves up to the ageing date."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.constraint,message:axs_stock_ageing.constraint_axs_stock_ageing_period_positive
+msgid "The period length must be at least one day."
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__bound_2
+msgid "Then up to"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__bound_3
+msgid "Then up to "
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__bound_4
+msgid "Then up to  "
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_list
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_list
+msgid "Total"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Undefined"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__uom_id
+msgid "Unit"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__unit_cost
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Unit Cost"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__bound_1
+msgid "Up to (days)"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__cost_basis
+msgid "Valuation"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "Value"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Value %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value_1
+msgid "Value 1"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value_2
+msgid "Value 2"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value_3
+msgid "Value 3"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value_4
+msgid "Value 4"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__value_5
+msgid "Value 5"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value_1
+msgid "Value Bucket 1"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value_2
+msgid "Value Bucket 2"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value_3
+msgid "Value Bucket 3"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value_4
+msgid "Value Bucket 4"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__value_5
+msgid "Value Bucket 5"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_wizard_form
+msgid "View"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_line__warehouse_id
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing__group_by__warehouse
+#: model:ir.model.fields.selection,name:axs_stock_ageing.selection__axs_stock_ageing_wizard__group_by__warehouse
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.view_stock_ageing_line_search
+msgid "Warehouse"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model:ir.model.fields,help:axs_stock_ageing.field_axs_stock_ageing__group_by
+msgid ""
+"Warehouse: transfers inside a warehouse keep the age. Location: every "
+"location is aged on its own. Company: all warehouses together."
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing__warehouse_ids
+#: model:ir.model.fields,field_description:axs_stock_ageing.field_axs_stock_ageing_wizard__warehouse_ids
+msgid "Warehouses"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "Yes"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "d"
+msgstr ""
+
+#. module: axs_stock_ageing
+#: model_terms:ir.ui.view,arch_db:axs_stock_ageing.report_stock_ageing
+msgid "days or more):"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/wizard/ageing_wizard.py:0
+msgid "over %s"
+msgstr ""
+
+#. module: axs_stock_ageing
+#. odoo-python
+#: code:addons/axs_stock_ageing/models/stock_ageing.py:0
+msgid "value"
+msgstr ""

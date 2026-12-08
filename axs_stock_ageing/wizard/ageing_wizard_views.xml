@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_ageing_wizard_form" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.wizard.form</field>
+        <field name="model">axs.stock.ageing.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Inventory Ageing Report">
+                <group>
+                    <group string="Ageing">
+                        <field name="date"/>
+                        <field name="bucket_mode" widget="radio" options="{'horizontal': true}"/>
+                        <field name="period_length" invisible="bucket_mode != 'period'" required="bucket_mode == 'period'"/>
+                        <label for="bound_1" string="Ranges (days)" invisible="bucket_mode != 'custom'"/>
+                        <div class="o_row" invisible="bucket_mode != 'custom'">
+                            <field name="bound_1" nolabel="1"/>
+                            <field name="bound_2" nolabel="1"/>
+                            <field name="bound_3" nolabel="1"/>
+                            <field name="bound_4" nolabel="1"/>
+                        </div>
+                        <field name="preview" readonly="1"/>
+                    </group>
+                    <group string="Analysis">
+                        <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                        <field name="company_id" invisible="1" groups="!base.group_multi_company"/>
+                        <field name="group_by"/>
+                        <field name="cost_basis"/>
+                        <field name="idle_days"/>
+                    </group>
+                </group>
+                <group string="Scope">
+                    <group>
+                        <field name="warehouse_ids" widget="many2many_tags" options="{'no_create': True}"
+                               domain="[('company_id', '=', company_id)]"/>
+                        <field name="location_ids" widget="many2many_tags" options="{'no_create': True}"
+                               domain="[('usage', '=', 'internal'), ('company_id', 'in', [company_id, False])]"/>
+                    </group>
+                    <group>
+                        <field name="category_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                        <field name="product_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    </group>
+                </group>
+                <p class="text-muted">
+                    Leave a filter empty to include everything. Categories include their sub-categories, and locations
+                    their sub-locations.
+                </p>
+                <footer>
+                    <button name="action_view" type="object" string="View" class="btn-primary" icon="fa-table"/>
+                    <button name="action_summary" type="object" string="Summary" icon="fa-bar-chart"/>
+                    <button name="action_pdf" type="object" string="PDF" icon="fa-file-pdf-o"/>
+                    <button name="action_xlsx" type="object" string="Excel" icon="fa-file-excel-o"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_stock_ageing_wizard" model="ir.actions.act_window">
+        <field name="name">Inventory Ageing</field>
+        <field name="res_model">axs.stock.ageing.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
