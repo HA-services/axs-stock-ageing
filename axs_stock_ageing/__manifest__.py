@@ -1,0 +1,28 @@
+{
+    'name': 'Inventory Ageing Report Pro | Stock Aging by Warehouse, Location and Category, PDF and Excel',
+    'version': '16.0.1.0.0',
+    'category': 'Inventory/Inventory',
+    'summary': 'How long your stock has been on the shelf and what it is worth: five age buckets, FIFO receipt '
+               'cost, idle stock, warehouses, locations, categories, pivot, graph, PDF and Excel.',
+    'description': 'Inventory ageing analysis by AXSync.',
+    'author': 'AXSync',
+    'website': 'https://axsync.com',
+    'support': 'hunain@axsync.com',
+    'license': 'OPL-1',
+    'price': 15.0,
+    'currency': 'USD',
+    'depends': ['stock'],
+    'data': [
+        'security/ageing_security.xml',
+        'security/ir.model.access.csv',
+        'data/ageing_data.xml',
+        'views/ageing_views.xml',
+        'wizard/ageing_wizard_views.xml',
+        'views/ageing_menus.xml',
+        'report/ageing_report.xml',
+        'report/ageing_report_templates.xml',
+    ],
+    'images': ['static/description/banner.png'],
+    'installable': True,
+    'application': False,
+}

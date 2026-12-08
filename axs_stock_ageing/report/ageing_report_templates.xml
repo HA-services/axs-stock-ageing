@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_stock_ageing">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <t t-set="o" t-value="doc"/>
+                    <t t-set="labels" t-value="doc._axs_labels()"/>
+                    <t t-set="lines" t-value="doc._axs_report_lines()"/>
+                    <div class="page" style="font-size: 11px;">
+                        <h3 style="margin-bottom: 4px;">Inventory Ageing as of <span t-field="doc.date"/></h3>
+                        <div style="color: #6c757d; margin-bottom: 10px;">
+                            <span t-field="doc.filters_text"/>.
+                            Grouped by <span t-field="doc.group_by"/>, valuation: <span t-field="doc.cost_basis"/>,
+                            prepared by <span t-field="doc.user_id"/>.
+                        </div>
+                        <table class="table table-sm" style="width: 100%;">
+                            <thead>
+                                <tr style="background-color: #18244a;">
+                                    <th style="color: #ffffff; background-color: #18244a;">Product</th>
+                                    <th style="color: #ffffff; background-color: #18244a;">Category</th>
+                                    <th t-if="doc.group_by != 'company'" style="color: #ffffff; background-color: #18244a;">
+                                        <t t-if="doc.group_by == 'location'">Location</t>
+                                        <t t-else="">Warehouse</t>
+                                    </th>
+                                    <th class="text-end" style="color: #ffffff; background-color: #18244a;">Unit Cost</th>
+                                    <th class="text-end" style="color: #ffffff; background-color: #18244a;">Quantity</th>
+                                    <th class="text-end" style="color: #ffffff; background-color: #18244a;">Value</th>
+                                    <t t-foreach="labels" t-as="label">
+                                        <th class="text-end" style="color: #ffffff; background-color: #18244a;"><t t-out="label"/> d</th>
+                                    </t>
+                                    <th class="text-end" style="color: #ffffff; background-color: #18244a;">Avg. Age</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="lines" t-as="line">
+                                    <td><span t-field="line.product_id"/></td>
+                                    <td><span t-field="line.categ_id"/></td>
+                                    <td t-if="doc.group_by == 'location'"><span t-field="line.location_id"/></td>
+                                    <td t-if="doc.group_by == 'warehouse'"><span t-field="line.warehouse_id"/></td>
+                                    <td class="text-end"><span t-field="line.unit_cost"/></td>
+                                    <td class="text-end"><span t-field="line.quantity"/> <span t-field="line.uom_id"/></td>
+                                    <td class="text-end"><span t-field="line.value"/></td>
+                                    <td class="text-end"><span t-field="line.value_1"/></td>
+                                    <td class="text-end"><span t-field="line.value_2"/></td>
+                                    <td class="text-end"><span t-field="line.value_3"/></td>
+                                    <td class="text-end"><span t-field="line.value_4"/></td>
+                                    <td class="text-end"><span t-field="line.value_5"/></td>
+                                    <td class="text-end"><t t-out="'%.0f' % line.avg_age"/></td>
+                                </tr>
+                                <tr t-if="not lines">
+                                    <td colspan="13" class="text-center text-muted">No stock in this analysis.</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr style="font-weight: bold; border-top: 2px solid #18244a;">
+                                    <td>Total</td>
+                                    <td/>
+                                    <td t-if="doc.group_by != 'company'"/>
+                                    <td/>
+                                    <td/>
+                                    <td class="text-end"><span t-field="doc.value"/></td>
+                                    <td class="text-end"><span t-field="doc.value_1"/></td>
+                                    <td class="text-end"><span t-field="doc.value_2"/></td>
+                                    <td class="text-end"><span t-field="doc.value_3"/></td>
+                                    <td class="text-end"><span t-field="doc.value_4"/></td>
+                                    <td class="text-end"><span t-field="doc.value_5"/></td>
+                                    <td/>
+                                </tr>
+                            </tfoot>
+                        </table>
+                        <p style="color: #6c757d;">
+                            Idle stock (no outgoing movement for <span t-field="doc.idle_days"/> days or more):
+                            <span t-field="doc.idle_value"/>.
+                        </p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>
