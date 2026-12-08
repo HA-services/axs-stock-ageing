@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="param_keep_days" model="ir.config_parameter">
+            <field name="key">axs_stock_ageing.keep_days</field>
+            <field name="value">30</field>
+        </record>
+        <record id="cron_stock_ageing_cleanup" model="ir.cron">
+            <field name="name">Inventory Ageing: delete old analyses</field>
+            <field name="model_id" ref="model_axs_stock_ageing"/>
+            <field name="state">code</field>
+            <field name="code">model._axs_autovacuum()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="True"/>
+        </record>
+    </data>
+</odoo>

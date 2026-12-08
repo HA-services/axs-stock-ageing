@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_stock_ageing" name="Inventory Ageing" parent="stock.menu_warehouse_report"
+              action="action_stock_ageing_wizard" sequence="120"/>
+    <menuitem id="menu_stock_ageing_history" name="Ageing History" parent="stock.menu_warehouse_report"
+              action="action_stock_ageing" sequence="121"/>
+</odoo>
