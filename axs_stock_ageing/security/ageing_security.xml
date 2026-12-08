@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rule_stock_ageing_company" model="ir.rule">
+        <field name="name">Inventory ageing: allowed companies</field>
+        <field name="model_id" ref="model_axs_stock_ageing"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_ageing_line_company" model="ir.rule">
+        <field name="name">Inventory ageing lines: allowed companies</field>
+        <field name="model_id" ref="model_axs_stock_ageing_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stock_ageing_user" model="ir.rule">
+        <field name="name">Inventory ageing: own analyses</field>
+        <field name="model_id" ref="model_axs_stock_ageing"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+    <record id="rule_stock_ageing_line_user" model="ir.rule">
+        <field name="name">Inventory ageing lines: own analyses</field>
+        <field name="model_id" ref="model_axs_stock_ageing_line"/>
+        <field name="domain_force">[('ageing_id.user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+    <record id="rule_stock_ageing_manager" model="ir.rule">
+        <field name="name">Inventory ageing: all analyses for administrators</field>
+        <field name="model_id" ref="model_axs_stock_ageing"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_manager'))]"/>
+    </record>
+    <record id="rule_stock_ageing_line_manager" model="ir.rule">
+        <field name="name">Inventory ageing lines: all for administrators</field>
+        <field name="model_id" ref="model_axs_stock_ageing_line"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('stock.group_stock_manager'))]"/>
+    </record>
+</odoo>

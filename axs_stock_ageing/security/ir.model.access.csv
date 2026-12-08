@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_ageing_user,stock ageing user,model_axs_stock_ageing,stock.group_stock_user,1,1,1,1
+access_stock_ageing_manager,stock ageing manager,model_axs_stock_ageing,stock.group_stock_manager,1,1,1,1
+access_stock_ageing_line_user,stock ageing line user,model_axs_stock_ageing_line,stock.group_stock_user,1,1,1,1
+access_stock_ageing_line_manager,stock ageing line manager,model_axs_stock_ageing_line,stock.group_stock_manager,1,1,1,1
+access_stock_ageing_wizard_user,stock ageing wizard,model_axs_stock_ageing_wizard,stock.group_stock_user,1,1,1,1

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- analyses -->
+    <record id="view_stock_ageing_form" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.form</field>
+        <field name="model">axs.stock.ageing</field>
+        <field name="arch" type="xml">
+            <form string="Inventory Ageing" create="0">
+                <header>
+                    <button name="action_open_lines" type="object" string="Open Analysis" class="btn-primary" icon="fa-table"/>
+                    <button name="action_print_pdf" type="object" string="PDF" icon="fa-file-pdf-o"/>
+                    <button name="action_export_xlsx" type="object" string="Excel" icon="fa-file-excel-o"/>
+                    <button name="action_recompute" type="object" string="Recompute" icon="fa-refresh"
+                            confirm="The lines are computed again with today's moves up to the ageing date."/>
+                    <button name="action_toggle_pinned" type="object" string="Keep" icon="fa-thumb-tack" invisible="pinned"/>
+                    <button name="action_toggle_pinned" type="object" string="Release" icon="fa-thumb-tack" invisible="not pinned"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_lines" type="object" class="oe_stat_button" icon="fa-cubes">
+                            <field name="line_count" widget="statinfo" string="Lines"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Kept" bg_color="text-bg-info" invisible="not pinned"/>
+                    <field name="pinned" invisible="1"/>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="date" readonly="1"/>
+                            <field name="filters_text" readonly="1"/>
+                            <field name="group_by" readonly="1"/>
+                            <field name="cost_basis" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="value" readonly="1"/>
+                            <field name="idle_value" readonly="1"/>
+                            <field name="quantity" readonly="1"/>
+                            <field name="user_id" readonly="1"/>
+                            <field name="company_id" readonly="1" groups="base.group_multi_company"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <separator string="Stock value by age (days)"/>
+                    <field name="summary_html" nolabel="1" readonly="1"/>
+                    <notebook>
+                        <page string="Options" name="options">
+                            <group>
+                                <group>
+                                    <field name="bucket_mode" readonly="1"/>
+                                    <field name="period_length" readonly="1" invisible="bucket_mode != 'period'"/>
+                                    <field name="bound_1" readonly="1" invisible="bucket_mode != 'custom'"/>
+                                    <field name="bound_2" readonly="1" invisible="bucket_mode != 'custom'"/>
+                                    <field name="bound_3" readonly="1" invisible="bucket_mode != 'custom'"/>
+                                    <field name="bound_4" readonly="1" invisible="bucket_mode != 'custom'"/>
+                                    <field name="idle_days" readonly="1"/>
+                                </group>
+                                <group>
+                                    <field name="warehouse_ids" widget="many2many_tags" readonly="1"/>
+                                    <field name="location_ids" widget="many2many_tags" readonly="1"/>
+                                    <field name="category_ids" widget="many2many_tags" readonly="1"/>
+                                    <field name="product_ids" widget="many2many_tags" readonly="1"/>
+                                    <field name="duration" readonly="1"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_list" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.list</field>
+        <field name="model">axs.stock.ageing</field>
+        <field name="arch" type="xml">
+            <tree string="Ageing Analyses" create="0">
+                <field name="pinned" widget="boolean_toggle"/>
+                <field name="name"/>
+                <field name="date"/>
+                <field name="filters_text"/>
+                <field name="group_by" optional="show"/>
+                <field name="cost_basis" optional="hide"/>
+                <field name="user_id" widget="many2one_avatar_user" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <field name="line_count" optional="hide"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="idle_value" optional="show"/>
+                <field name="value" sum="Total"/>
+                <field name="create_date" string="Prepared On" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_search" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.search</field>
+        <field name="model">axs.stock.ageing</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="user_id"/>
+                <filter name="mine" string="My Analyses" domain="[('user_id', '=', uid)]"/>
+                <filter name="kept" string="Kept" domain="[('pinned', '=', True)]"/>
+                <separator/>
+                <filter name="ageing_date" string="Ageing Date" date="date"/>
+                <filter name="group_user" string="Prepared By" context="{'group_by': 'user_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_ageing" model="ir.actions.act_window">
+        <field name="name">Ageing History</field>
+        <field name="res_model">axs.stock.ageing</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No ageing analysis yet</p>
+            <p>Run Inventory > Reporting > Inventory Ageing. Each analysis is kept here so you can compare periods;
+               mark the ones to keep, the others are cleaned up automatically.</p>
+        </field>
+    </record>
+
+    <!-- lines -->
+    <record id="view_stock_ageing_line_list" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.line.list</field>
+        <field name="model">axs.stock.ageing.line</field>
+        <field name="arch" type="xml">
+            <tree string="Inventory Ageing" create="0" edit="0" delete="0" decoration-danger="is_negative"
+                  decoration-warning="is_idle and not is_negative">
+                <field name="default_code" optional="hide"/>
+                <field name="product_id"/>
+                <field name="categ_id" optional="show"/>
+                <field name="warehouse_id" optional="show"/>
+                <field name="location_id" optional="hide"/>
+                <field name="uom_id" optional="hide" groups="uom.group_uom"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="unit_cost" optional="show"/>
+                <field name="quantity" sum="Total"/>
+                <field name="value" sum="Total"/>
+                <field name="qty_1" sum="Total" optional="hide"/>
+                <field name="value_1" sum="Total" optional="show"/>
+                <field name="qty_2" sum="Total" optional="hide"/>
+                <field name="value_2" sum="Total" optional="show"/>
+                <field name="qty_3" sum="Total" optional="hide"/>
+                <field name="value_3" sum="Total" optional="show"/>
+                <field name="qty_4" sum="Total" optional="hide"/>
+                <field name="value_4" sum="Total" optional="show"/>
+                <field name="qty_5" sum="Total" optional="hide"/>
+                <field name="value_5" sum="Total" optional="show"/>
+                <field name="avg_age" optional="show"/>
+                <field name="oldest_date" optional="hide"/>
+                <field name="last_out_date" optional="hide"/>
+                <field name="idle_days" optional="hide"/>
+                <field name="is_idle" optional="hide"/>
+                <field name="is_negative" column_invisible="True"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_line_form" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.line.form</field>
+        <field name="model">axs.stock.ageing.line</field>
+        <field name="arch" type="xml">
+            <form string="Ageing Line" create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_open_moves" type="object" string="Stock Moves" icon="fa-exchange"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="product_id" readonly="1"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="categ_id"/>
+                            <field name="warehouse_id"/>
+                            <field name="location_id" invisible="not location_id"/>
+                            <field name="quantity"/>
+                            <field name="uom_id"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="unit_cost"/>
+                            <field name="value"/>
+                        </group>
+                        <group>
+                            <field name="avg_age"/>
+                            <field name="oldest_date"/>
+                            <field name="last_out_date"/>
+                            <field name="idle_days"/>
+                            <field name="is_idle"/>
+                            <field name="is_negative" invisible="not is_negative"/>
+                        </group>
+                    </group>
+                    <group string="By age">
+                        <group>
+                            <field name="qty_1"/>
+                            <field name="qty_2"/>
+                            <field name="qty_3"/>
+                            <field name="qty_4"/>
+                            <field name="qty_5"/>
+                        </group>
+                        <group>
+                            <field name="value_1"/>
+                            <field name="value_2"/>
+                            <field name="value_3"/>
+                            <field name="value_4"/>
+                            <field name="value_5"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_line_pivot" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.line.pivot</field>
+        <field name="model">axs.stock.ageing.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Inventory Ageing">
+                <field name="categ_id" type="row"/>
+                <field name="value_1" type="measure"/>
+                <field name="value_2" type="measure"/>
+                <field name="value_3" type="measure"/>
+                <field name="value_4" type="measure"/>
+                <field name="value_5" type="measure"/>
+                <field name="value" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_line_graph" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.line.graph</field>
+        <field name="model">axs.stock.ageing.line</field>
+        <field name="arch" type="xml">
+            <graph string="Inventory Ageing" type="bar">
+                <field name="categ_id"/>
+                <field name="value_5" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_stock_ageing_line_search" model="ir.ui.view">
+        <field name="name">axs.stock.ageing.line.search</field>
+        <field name="model">axs.stock.ageing.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="categ_id" operator="child_of"/>
+                <field name="warehouse_id"/>
+                <field name="location_id"/>
+                <filter name="has_stock" string="Has Stock" domain="[('quantity', '>', 0)]"/>
+                <filter name="oldest" string="Oldest Bucket Has Stock" domain="[('oldest_has_stock', '=', True)]"/>
+                <filter name="idle" string="Idle Stock" domain="[('is_idle', '=', True)]"/>
+                <filter name="negative" string="Negative Stock" domain="[('is_negative', '=', True)]"/>
+                <separator/>
+                <filter name="group_categ" string="Category" context="{'group_by': 'categ_id'}"/>
+                <filter name="group_warehouse" string="Warehouse" context="{'group_by': 'warehouse_id'}"/>
+                <filter name="group_location" string="Location" context="{'group_by': 'location_id'}"/>
+                <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_ageing_lines" model="ir.actions.act_window">
+        <field name="name">Inventory Ageing</field>
+        <field name="res_model">axs.stock.ageing.line</field>
+        <field name="view_mode">tree,pivot,graph,form</field>
+        <field name="search_view_id" ref="view_stock_ageing_line_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No stock in this analysis</p>
+            <p>No storable product had stock in the selected warehouses and locations on the ageing date.</p>
+        </field>
+    </record>
+</odoo>
